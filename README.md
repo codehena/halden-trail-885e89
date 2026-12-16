@@ -1,6 +1,6 @@
 # Halden Trail: refund desk
 
-Built and released by trp2-harness. Current release: 1.0.0. Policy versions: policy-v1.
+Built and released by trp2-harness. Current release: 1.1.0. Policy versions: policy-v1, policy-v2.
 
 - `mold/mold.json`: what this app does and why (rules, parameters with their sources, defaults).
 - `mold/policy.json`: the policy as data the app loads.
